@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "superhero",
+  "version": "${version}",
+  "name": "Superhero Mod",
+  "description": "Superhero armor and items.",
+  "authors": ["angadbrar"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.superhero.SuperheroMod"],
+    "client": ["com.example.superhero.client.SuperheroClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

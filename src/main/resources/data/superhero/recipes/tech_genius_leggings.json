@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "superhero:charged_arc_reactor_core" }
+  },
+  "result": { "item": "superhero:tech_genius_leggings" }
+}

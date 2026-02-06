@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "superhero:uru_metal" },
+    { "item": "minecraft:blaze_powder" },
+    { "item": "minecraft:gold_ingot" }
+  ],
+  "result": { "item": "superhero:refined_uru_metal" }
+}

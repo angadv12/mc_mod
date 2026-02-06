@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    "R R"
+  ],
+  "key": {
+    "R": {
+      "item": "superhero:radioactive_isotope"
+    }
+  },
+  "result": {
+    "item": "superhero:titan_boots"
+  }
+}

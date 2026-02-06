@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "superhero:super_soldier_serum" },
+    { "item": "minecraft:redstone" },
+    { "item": "minecraft:glowstone_dust" }
+  ],
+  "result": { "item": "superhero:stabilized_serum" }
+}

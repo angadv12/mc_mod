@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "ICB",
+    " I "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "C": { "item": "superhero:charged_arc_reactor_core" },
+    "B": { "item": "minecraft:blaze_powder" }
+  },
+  "result": { "item": "superhero:repulsor_gauntlet" }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "SSS",
+    " S "
+  ],
+  "key": {
+    "S": { "item": "superhero:stabilized_serum" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "item": "superhero:vibranium_shield" }
+}

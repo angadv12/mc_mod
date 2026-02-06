@@ -1,0 +1,10 @@
+AGENTS.md
+CODEX_PROMPT.md
+.gradle
+build
+gradle/
+build.gradle
+gradle.properties
+gradlew
+gradlew.bat
+settings.gradle

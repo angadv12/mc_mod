@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/shield_blocking",
+  "textures": {
+    "particle": "superhero:item/vibranium_shield",
+    "texture": "superhero:item/vibranium_shield"
+  }
+}

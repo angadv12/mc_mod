@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    " U ",
+    " S "
+  ],
+  "key": {
+    "U": { "item": "superhero:refined_uru_metal" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "superhero:mjolnir" }
+}

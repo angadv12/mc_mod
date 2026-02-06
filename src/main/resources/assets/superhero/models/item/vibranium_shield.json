@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/shield",
+  "textures": {
+    "particle": "superhero:item/vibranium_shield",
+    "texture": "superhero:item/vibranium_shield"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1.0
+      },
+      "model": "superhero:item/vibranium_shield_blocking"
+    }
+  ]
+}

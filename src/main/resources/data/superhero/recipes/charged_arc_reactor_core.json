@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "superhero:arc_reactor_core" },
+    { "item": "minecraft:redstone_block" },
+    { "item": "minecraft:ender_pearl" }
+  ],
+  "result": { "item": "superhero:charged_arc_reactor_core" }
+}

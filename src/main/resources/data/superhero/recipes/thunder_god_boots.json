@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "U U",
+    "U U"
+  ],
+  "key": {
+    "U": { "item": "superhero:refined_uru_metal" }
+  },
+  "result": { "item": "superhero:thunder_god_boots" }
+}
